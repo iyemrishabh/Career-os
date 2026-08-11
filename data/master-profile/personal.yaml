@@ -1,0 +1,56 @@
+# =====================================================
+# Career OS - Master Profile
+# File: personal.yaml
+# Purpose:
+#   Stable personal and professional identity information.
+#   This file acts as the primary identity source for
+#   resume generation, cover letters, LinkedIn, GitHub,
+#   and other career documents.
+# =====================================================
+
+profile:
+  first_name: Rishabh
+  last_name: Maheshwari
+  preferred_name: Rishabh
+
+  current_title: Cloud Engineer
+
+  total_experience: 4
+
+  location:
+    city: Indore
+    state: Madhya Pradesh
+    country: India
+
+  work_authorization:
+    country: India
+    sponsorship_required: false
+
+  contact:
+    email: ""
+    phone: ""
+
+  links:
+    linkedin: ""
+    github: ""
+    portfolio: ""
+    website: ""
+
+  career:
+    current_company: Tata Consultancy Services
+    employment_status: Full-time
+    open_to_work: true
+    preferred_roles:
+      - Cloud Engineer
+
+    preferred_work_types:
+      - Full-time
+
+    preferred_locations:
+      - Remote
+      - India
+
+  preferences:
+    resume_language: English
+    date_format: DD-MM-YYYY
+    timezone: Asia/Kolkata

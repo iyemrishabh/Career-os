@@ -1,0 +1,56 @@
+# =====================================================
+# Career OS
+# File: jd_analysis_rules.yaml
+# Purpose:
+#   Defines how every Job Description should be analyzed.
+# =====================================================
+
+version: 1.0
+
+analysis_order:
+
+  - company
+  - role
+  - seniority
+  - employment
+  - responsibilities
+  - required_skills
+  - preferred_skills
+  - technologies
+  - certifications
+  - business_keywords
+  - ats_keywords
+  - soft_skills
+  - quantified_expectations
+
+matching_rules:
+
+  prioritize:
+    - required_skills
+    - responsibilities
+    - measurable_results
+    - technologies
+    - certifications
+
+  avoid:
+    - keyword_stuffing
+    - fabricated_experience
+    - irrelevant_projects
+
+resume_strategy:
+
+  bullet_order:
+    - highest_relevance
+    - measurable_impact
+    - business_value
+
+  keyword_strategy:
+    natural_language: true
+    exact_match_when_possible: true
+    synonyms: true
+
+  truthfulness:
+    fabricate_experience: false
+    improve_presentation: true
+    rewrite_for_clarity: true
+    quantify_when_supported: true

@@ -1,0 +1,35 @@
+# =====================================================
+# Career OS - Master Profile
+# File: education.yaml
+# Purpose:
+#   Formal education history.
+# =====================================================
+
+education:
+
+  - id: edu-001
+
+    institution:
+      name:
+      city:
+      state:
+      country:
+
+    degree:
+      level:
+      title:
+      specialization:
+
+    duration:
+      start_date:
+      end_date:
+
+    grading:
+      cgpa:
+      percentage:
+
+    coursework: []
+
+    achievements: []
+
+    notes:

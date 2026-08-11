@@ -1,0 +1,92 @@
+# =====================================================
+# Career OS - Master Profile
+# File: experience.yaml
+# Purpose:
+#   Complete professional experience database.
+#   Stores facts only.
+#   AI uses this file to generate ATS-optimized resumes.
+# =====================================================
+
+experience:
+
+  - id: exp-001
+
+    company:
+      name:
+      client:
+      domain:
+
+    role:
+      title:
+      employment_type:
+      work_mode:
+      seniority:
+
+    duration:
+      start_date:
+      end_date:
+      currently_working:
+
+    location:
+      city:
+      state:
+      country:
+
+    summary: ""
+
+    responsibilities:
+
+      - id:
+        description:
+
+      - id:
+        description:
+
+    achievements:
+
+      - id:
+        description:
+        impact:
+        metrics:
+
+    technologies:
+
+      cloud:
+
+      programming:
+
+      infrastructure:
+
+      monitoring:
+
+      devops:
+
+      databases:
+
+      ai_tools:
+
+      other:
+
+    business_outcomes:
+
+      - ""
+
+    ats_keywords:
+
+      - ""
+
+    evidence:
+
+      github:
+
+      documentation:
+
+      certificates:
+
+      awards:
+
+      jira_reference:
+
+      performance_review:
+
+    notes:

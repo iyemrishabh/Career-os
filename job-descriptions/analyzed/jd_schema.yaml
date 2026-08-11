@@ -1,0 +1,84 @@
+# =====================================================
+# Career OS
+# File: jd_schema.yaml
+# Purpose:
+#   Standard output format for every analyzed Job Description.
+# =====================================================
+
+job:
+
+  metadata:
+
+    company:
+
+    role:
+
+    seniority:
+
+    employment_type:
+
+    location:
+
+    work_mode:
+
+    source:
+
+    date_added:
+
+  summary:
+
+  responsibilities: []
+
+  required_skills: []
+
+  preferred_skills: []
+
+  technologies:
+
+    cloud: []
+
+    programming: []
+
+    infrastructure: []
+
+    containers: []
+
+    monitoring: []
+
+    ci_cd: []
+
+    databases: []
+
+    ai_tools: []
+
+    other: []
+
+  certifications: []
+
+  business_traits: []
+
+  ats_keywords: []
+
+  interview_focus: []
+
+  matched_profile:
+
+    strengths: []
+
+    gaps: []
+
+    suggested_projects: []
+
+    suggested_learning: []
+
+  resume_strategy:
+
+    emphasize: []
+
+    de_emphasize: []
+
+    remove: []
+
+    prioritize: []
+
+  notes:
